@@ -25,7 +25,7 @@ const { execFileSync } = require('node:child_process');
 const AUTHOR_SLOTS = [
   { files: /^LICENSE$/, re: /^(\s*Copyright\s+(?:\(c\)\s*)?\d{4}(?:-\d{4})?\s+).*$/i, keep: '$1' },
   { files: /^plugins\/[^/]+\/\.claude-plugin\/plugin\.json$/, re: /^(\s*"name"\s*:\s*")[^"\s]+(?:\s+[^"\s]+)+(")/, keep: '$1$2' },
-  { files: /^(?:README\.md|plugins\/[^/]+\/\.claude-plugin\/plugin\.json)$/, re: /\b[A-Za-z0-9-]+\/(agent-checks|foam-type-check)\b/g, keep: ' $1' }
+  { files: /^(?:README\.md|plugins\/[^/]+\/\.claude-plugin\/plugin\.json)$/, re: /\b[A-Za-z0-9-]+\/(agent-checks|foam-type-check|foam-tools)\b/g, keep: ' $1' }
 ];
 
 const ROWS = [

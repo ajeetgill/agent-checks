@@ -91,6 +91,7 @@ test('the GitHub login is allowed only in front of the repo name in the README; 
   assert.deepStrictEqual(ids('/plugin marketplace add janeroe9/agent-checks', 'README.md'), []);
   assert.deepStrictEqual(ids('git clone https://github.com/janeroe9/agent-checks.git', 'README.md'), []);
   assert.deepStrictEqual(ids('/plugin marketplace add janeroe9/foam-type-check', 'README.md'), []);
+  assert.deepStrictEqual(ids('/plugin marketplace add janeroe9/foam-tools', 'README.md'), []);
   assert.deepStrictEqual(ids('ask janeroe9 first', 'README.md'), [ 'word' ]);
   assert.deepStrictEqual(ids('see janeroe9/other-repo', 'README.md'), [ 'word' ]);
   assert.deepStrictEqual(ids('add janeroe9/agent-checks', 'docs/setup.md'), [ 'word' ]);

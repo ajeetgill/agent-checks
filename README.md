@@ -49,7 +49,7 @@ exports rows.
 In Claude Code:
 
 ```
-/plugin marketplace add ajeetgill/foam-type-check
+/plugin marketplace add ajeetgill/foam-tools
 /plugin install foam-checks@foam-tools
 ```
 
